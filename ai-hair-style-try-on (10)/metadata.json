@@ -1,0 +1,7 @@
+{
+  "name": "AI Hair Style Try-On",
+  "description": "An innovative web application that allows users to virtually try on different hairstyles using AI. Upload your photo, select a style, and see a new you in seconds. Features a guest mode for quick access.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
